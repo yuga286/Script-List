@@ -1,0 +1,22 @@
+client script:
+stop the new entry in the work order
+autofilling of the gst tretment
+extra production
+stock entry
+discount
+bom custom
+sales invoice uom conversion
+delivery note
+uom conversion
+site form
+
+server script:
+process loss
+supplier account(api)
+customer account addition(api)
+expense approval
+stock entry for qty
+price verification si
+price verification dn
+price verification
+get item supplier(api)
